@@ -7,7 +7,9 @@
     "build": "esbuild astro/app.js --bundle --minify --format=iife --legal-comments=inline --outfile=chart.bundle.js"
   },
   "dependencies": {
-    "astronomy-engine": "^2.1.19"
+    "astronomy-engine": "^2.1.19",
+    "maplibre-gl": "^4.7.1",
+    "tz-lookup": "^6.1.25"
   },
   "devDependencies": {
     "esbuild": "^0.28.2"
