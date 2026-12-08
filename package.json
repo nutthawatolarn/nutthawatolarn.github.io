@@ -1,0 +1,11 @@
+{
+  "name": "birth-chart",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "astronomy-engine": "^2.1.19"
+  }
+}
